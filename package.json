@@ -1,0 +1,16 @@
+{
+  "name": "mi-calculadora",
+  "version": "1.0.0",
+  "description": "Una calculadora básica de consola hecha en JavaScript",
+  "main": "calculadora.js",
+  "scripts": {
+    "start": "node calculadora.js"
+  },
+  "keywords": [
+    "calculadora",
+    "javascript",
+    "node"
+  ],
+  "author": "Deiveracevedo",
+  "license": "MIT"
+}
